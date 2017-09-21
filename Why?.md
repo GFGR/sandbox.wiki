@@ -28,12 +28,19 @@ It is mostly just plain text with a few special punctuation characters to add fo
 
 One of the great things about GitHub, to me, is having all previous versions of changes stored, along with records of who made edits and an easy way to see the differences between versions.
 
-## More Examples
+## Example
 
 If you're at all interested in this, I'll take Don's [most recent meeting notes](http://gfgr.proboards.com/thread/191/concom-9-20-2017) and put them into this Sandbox repo along with action items as issues to let you see what some of the possibilities are.
 
 We can talk about whether to use the Wiki or whether to put documents directly into a repository. You can edit both on the Web but would need to have docs in a repo that you clone to work on them offline--I'm both giddy at and terrified of the idea of teaching Don how to clone a repo, make changes and commit them, and then push them back to GitHub.
 
+### 2017-09-20 ConCom Meeting Minutes
+
+- https://github.com/GFGR/sandbox/issues/7
+
+I created labels for each subcommittee and a couple of milestones for tracking stuff. I created the meeting minutes as an issue (with a ConCom Meeting Minutes label) since it will be easy to find all meeting minutes in the future just by [filtering on that label.](https://github.com/GFGR/sandbox/labels/ConCom%20Meeting%20Minutes)
+
+We can do the same kind of filtering by milestone or by subcommittee or, when we have peoples' accounts here, by the person to which something is assigned, or to [anything that is unassigned](https://github.com/GFGR/sandbox/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) (which is everything right now).
 ## Conclusion
 
 Maybe I'm crazy for thinking we can make GitHub work for this. Regardless of what tool we choose, I'm convinced that we must have a way to manage our structured communication: **our documentation and our action items.**
